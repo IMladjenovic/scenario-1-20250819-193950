@@ -1,0 +1,11 @@
+{
+  "name": "todo-app",
+  "scripts": {
+    "test": "jest",
+    "start": "node server.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jsdom": "^24.1.1"
+  }
+}
